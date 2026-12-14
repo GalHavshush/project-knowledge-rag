@@ -13,13 +13,11 @@ Work in progress. Planned:
 
 ## Development
 
-Requires [uv](https://docs.astral.sh/uv/) and Docker.
+Requires [uv](https://docs.astral.sh/uv/).
 
 ```bash
-make install   # dependencies + pre-commit hooks
-make check     # lint, type-check, tests
-make up        # local Postgres (pgvector)
-make run       # API on http://localhost:8000
+uv run pytest                                   # run the tests
+uv run uvicorn knowledge_rag.app:app --reload   # API on http://localhost:8000
 ```
 
 ## License

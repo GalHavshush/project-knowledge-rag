@@ -1,0 +1,22 @@
+[project]
+name = "knowledge-rag"
+version = "0.1.0"
+description = "RAG over GitHub repositories with cited answers"
+authors = [
+    { name = "GalHavshush", email = "136247854+GalHavshush@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.1",
+    "uvicorn>=0.57.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.1",
+    "pytest>=9.2.0",
+]
