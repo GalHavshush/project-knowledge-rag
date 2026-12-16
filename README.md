@@ -23,6 +23,12 @@ uv run mypy                                     # type-check (strict)
 uv run uvicorn knowledge_rag.app:app --reload   # API on http://localhost:8000
 ```
 
+Enable the git hooks (Ruff + gitleaks secret scan) once per clone:
+
+```bash
+uv run pre-commit install
+```
+
 ## License
 
 MIT
