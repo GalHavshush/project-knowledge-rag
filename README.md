@@ -29,6 +29,15 @@ Enable the git hooks (Ruff + gitleaks secret scan) once per clone:
 uv run pre-commit install
 ```
 
+## Docker
+
+```bash
+docker build -t knowledge-rag .
+docker run --rm -p 8080:8080 knowledge-rag   # http://localhost:8080/healthz
+```
+
+The image listens on `$PORT` (default 8080) and runs as a non-root user.
+
 ## License
 
 MIT
