@@ -38,6 +38,19 @@ docker run --rm -p 8080:8080 knowledge-rag   # http://localhost:8080/healthz
 
 The image listens on `$PORT` (default 8080) and runs as a non-root user.
 
+## Local database
+
+Postgres 16 with [pgvector](https://github.com/pgvector/pgvector), via Docker Compose.
+
+```bash
+cp .env.example .env                 # once; placeholders only, .env is gitignored
+docker compose up -d --wait db       # start (listens on 127.0.0.1:$POSTGRES_PORT, default 5432)
+docker compose exec db psql -U postgres -d knowledge_rag   # open a SQL shell
+docker compose down                  # stop; add -v to also wipe the data
+```
+
+Set `POSTGRES_PORT` in `.env` if 5432 is already used by a local Postgres.
+
 ## License
 
 MIT
