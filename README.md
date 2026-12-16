@@ -19,6 +19,7 @@ Requires [uv](https://docs.astral.sh/uv/).
 uv run pytest                                   # run the tests
 uv run ruff check .                             # lint (add --fix to auto-fix)
 uv run ruff format .                            # format (add --check to only report)
+uv run mypy                                     # type-check (strict)
 uv run uvicorn knowledge_rag.app:app --reload   # API on http://localhost:8000
 ```
 
