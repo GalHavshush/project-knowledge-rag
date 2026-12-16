@@ -1,5 +1,7 @@
 # project-knowledge-rag
 
+[![CI](https://github.com/GalHavshush/project-knowledge-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/GalHavshush/project-knowledge-rag/actions/workflows/ci.yml)
+
 Ask questions about a GitHub repository's code and docs. Get grounded answers with line-level citations, or an honest "I don't know".
 
 Work in progress. Planned:
