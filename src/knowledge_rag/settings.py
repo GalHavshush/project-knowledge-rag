@@ -8,3 +8,6 @@ class Settings(BaseSettings):
 
     # e.g. postgresql+asyncpg://user:password@localhost:5432/dbname
     database_url: str
+
+    # Optional: raises GitHub rate limits and allows private repos. Never log it.
+    github_token: str | None = None
