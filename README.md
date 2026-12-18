@@ -53,6 +53,8 @@ docker compose down                  # stop; add -v to also wipe the data
 
 Set `POSTGRES_PORT` in `.env` if 5432 is already used by a local Postgres.
 
+Apply the schema with `uv run alembic upgrade head` (undo with `uv run alembic downgrade base`).
+
 The app reads `DATABASE_URL` from the environment or `.env` (see `.env.example`). Tests start their own throwaway Postgres container via testcontainers, so Docker must be running for `uv run pytest`.
 
 ## License
